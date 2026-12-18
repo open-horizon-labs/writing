@@ -1,0 +1,7 @@
+{
+  "name": "@open-horizon-labs/writing",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Agent skills for drafting, revising, and reviewing prose.",
+  "license": "MIT"
+}

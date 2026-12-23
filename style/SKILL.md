@@ -55,13 +55,16 @@ Formulaic contrast can sound profound while dodging the concrete claim. Replace 
 
 ### Diction
 
-Prefer concrete nouns and strong verbs. Replace inflated words with the thing happening. Keep technical terms when the intended reader needs them; define them when the reader does not.
+Prefer concrete nouns and strong verbs. Replace inflated words with the thing happening, and cut empty intensifiers or redundant qualifiers (`actually` without a live contrast, `the full essay`, `really`, `truly`). Keep technical terms when the intended reader needs them; define them when the reader does not.
 
 ### Concept agency
 
-Do not give human agency to concepts, abstractions, or artifacts unless the prose is intentionally metaphorical. Concepts do not want, believe, ask, know, prove, or decide. Documents, dashboards, metrics, models, processes, systems, and incentives can constrain, display, reward, route, omit, or require; people interpret, trust, ignore, decide, and act.
+Check what can have intent—both as **subject** and as **object**—unless metaphor is intentional.
 
-Replace concept agency with the real actor or mechanism. If the actor is unknown, say what the artifact does and who treats it as meaningful.
+- **Subject side:** concepts, code, and documents do not want, believe, assume, know, decide, ask, or tell. Watch especially for quiet everyday verbs that slip past obvious anthropomorphism: `the first version assumed` -> `I assumed in the first version`; `the sketch said / tells me` -> `the sketch specifies / records`; `the demo tells me` -> `the demo proves`; `the adapter asks` -> `the adapter polls`; `the prompt told / asked` -> `the workflow instructed ... to check`.
+- **Object side:** do not aim intent-bearing verbs (`reward`, `punish`, `blame`, `persuade`, `teach`, `incentivize`) at things without intent. Metrics can reward *people* for behaviors; they cannot `reward the bugs` (`copy over` or `preserve the bugs`).
+
+Systems, dashboards, specs, and processes display, record, poll, constrain, route, omit, or require; people assume, interpret, trust, ignore, decide, and act. If the human actor is unknown, say what the artifact does and who treats it as meaningful.
 
 ### Hedging and uncertainty
 

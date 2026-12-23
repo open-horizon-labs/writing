@@ -26,11 +26,11 @@ Bad signs:
 
 - passive voice hides responsibility;
 - nominalizations turn verbs into fog: `implementation`, `alignment`, `prioritization`, `enablement`, `optimization`;
-- artifacts get human agency: `the dashboard wants`, `the document ensures`, `the process believes`.
+- artifacts or concepts get human intent—either as subject (`the dashboard wants`, `the first version assumed`, `the sketch tells me`, `the adapter asks`, `the prompt told the agent`) or as recipient of an intent-bearing verb (`reward the bugs`, `punish the schema`, `convince the model`).
 
 Fix:
 
-- name who did it, who decided, who failed, who owns it, or which mechanism caused it;
+- ask what can have intent; name the human actor (`I assumed`, `a reviewer checks`) or the concrete mechanism (`the sketch records`, `the adapter polls`, `the metric copies over the bugs`, `metrics reward people for shipping fast`);
 - if the actor is unknown, say `we do not know who owns this yet` instead of pretending the action happened by itself.
 
 ### 3. Jargon as camouflage
@@ -50,11 +50,12 @@ Fix:
 Bad signs:
 
 - `very`, `deeply`, `robust`, `world-class`, `best-in-class`, `significant`, `meaningful`, `many`, `some`, `various`, `several`, `expected to`, `linked to`, `may help`;
+- empty intensifiers and redundant qualifiers: `actually` (when no live misconception is being contrasted: `how I actually build` -> `how I build`), `full` (`the full essay` -> `the essay`, `full post` -> `post`), `really`, `truly`, `literally`;
 - false exactness without source or baseline.
 
 Fix:
 
-- cut intensifiers;
+- cut empty intensifiers and redundant qualifiers (`actually`, `full`, `really`, `truly`) unless removing them changes the meaning;
 - replace vague scale with a number, range, example, or admission that the scale is unknown;
 - preserve real uncertainty with a reason: `We have not measured retention yet`, not `This may potentially improve retention`.
 
@@ -99,6 +100,8 @@ Use these labels when they appear. They describe a sentence pattern, not who wro
 | Importance puffery | State the fact and let the reader judge its importance. |
 | Weasel attribution | Name the source or mark the claim unsupported. |
 | Fake-strong verb | Prefer the plain verb or name what the system actually does. |
+| Quiet concept/artifact agency | Check both subject and object for intent: replace `the first version assumed`, `the sketch tells me`, `the adapter asks`, or `reward the bugs` with the person or actual mechanism. |
+| Empty intensifier / redundant qualifier | Delete `actually` (outside a direct contrast), `full` (`the full essay` -> `the essay`), `really`, and `truly` when they add no information. |
 | Synonym cycling | Repeat the right noun instead of rotating `agent`, `assistant`, and `tool`. |
 | Dramatic fragmentation | Rejoin stacked fragments unless the fragment is clear, intentional, and characteristic. |
 | Robotic rhythm | Vary sentence shape for meaning, not by applying a fixed punchy pattern. |

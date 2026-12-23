@@ -174,18 +174,20 @@ When cutting abstraction, do not merely swap in simpler words. Name what continu
 
 Concept agency rule:
 
-- Do not give human agency to concepts, abstractions, or artifacts unless the prose is intentionally metaphorical.
-- Concepts do not want, believe, ask, know, prove, decide, warn, confess, or care.
-- Documents, dashboards, metrics, models, processes, systems, and incentives can constrain, display, reward, route, omit, require, or make an action easier/harder.
-- People interpret, trust, ignore, decide, approve, reject, and act.
-- If the human actor is unknown, name the mechanism: `the dashboard hides failed jobs`, `the policy requires approval`, `the metric rewards speed over accuracy`.
+- Test what can actually have intent—both as **subject** and as **recipient (object)**—unless metaphor is intentional.
+- **Subject side:** concepts, code, and documents do not want, believe, assume, ask, tell, say, know, decide, warn, confess, or care. Catch both theatrical verbs (`wants`, `admits`) and quiet everyday verbs (`assumed`, `said`, `tells me`, `asks`, `spoke to`).
+- **Object side:** do not aim intent-bearing verbs (`reward`, `punish`, `blame`, `persuade`, `teach`, `incentivize`) at inanimate artifacts, code, or bugs. Incentives reward *people* for behaviors; a metric cannot reward a bug.
+- Documents, dashboards, metrics, models, processes, and systems record, specify, display, poll, constrain, route, omit, or require.
+- People assume, interpret, trust, ignore, decide, approve, reject, and act.
+- If the human actor is unknown, name the mechanism: `the dashboard hides failed jobs`, `the policy requires approval`, `the metric rewards teams for speed over accuracy`.
 
 Examples:
 
-- Concept agency: `The framework wants teams to move faster.`
-- Direct: `The framework rewards teams for shipping before review.`
-- Artifact agency: `The dashboard admits the incident is larger than reported.`
-- Direct: `The dashboard shows errors from three services, not one.`
+- Theatrical subject: `The framework wants teams to move faster.` -> `The framework rewards teams for shipping before review.`
+- Theatrical artifact: `The dashboard admits the incident is larger than reported.` -> `The dashboard shows errors from three services, not one.`
+- Quiet cognition verb: `The first version assumed the hard part was routing.` -> `In the first version, I assumed the hard part was routing.`
+- Quiet speech verb: `The sketch tells me what we intend` / `The adapter asks the server` -> `The sketch records what we intend` / `The adapter polls the server`.
+- Recipient without intent: `Scoring against Excel will reward the bugs the spreadsheet already has.` -> `Scoring against Excel will copy over the bugs the spreadsheet already has.`
 - Unknown actor: `The artifact keeps circulating and getting treated as valid.`
 
 Hedging rule:

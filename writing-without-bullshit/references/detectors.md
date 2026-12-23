@@ -26,11 +26,11 @@ Bad signs:
 
 - passive voice hides responsibility;
 - nominalizations turn verbs into fog: `implementation`, `alignment`, `prioritization`, `enablement`, `optimization`;
-- artifacts get human agency: `the dashboard wants`, `the document ensures`, `the process believes`.
+- artifacts or concepts get human intent—either as subject (`the dashboard wants`, `the first version assumed`, `the sketch tells me`, `the adapter asks`, `the prompt told the agent`) or as recipient of an intent-bearing verb (`reward the bugs`, `punish the schema`, `convince the model`).
 
 Fix:
 
-- name who did it, who decided, who failed, who owns it, or which mechanism caused it;
+- ask what can actually have intent; name the human actor (`I assumed`, `a reviewer checks`) or the concrete mechanism (`the sketch records`, `the adapter polls`, `the metric copies over the bugs`, `metrics reward people for shipping fast`);
 - if the actor is unknown, say `we do not know who owns this yet` instead of pretending the action happened by itself.
 
 ### 3. Jargon as camouflage
@@ -99,6 +99,7 @@ Use these labels when they appear. They describe a sentence pattern, not who wro
 | Importance puffery | State the fact and let the reader judge its importance. |
 | Weasel attribution | Name the source or mark the claim unsupported. |
 | Fake-strong verb | Prefer the plain verb or name what the system actually does. |
+| Quiet concept/artifact agency | Check both subject and object for intent: replace `the first version assumed`, `the sketch tells me`, `the adapter asks`, or `reward the bugs` with the person or actual mechanism. |
 | Synonym cycling | Repeat the right noun instead of rotating `agent`, `assistant`, and `tool`. |
 | Dramatic fragmentation | Rejoin stacked fragments unless the fragment is clear, intentional, and characteristic. |
 | Robotic rhythm | Vary sentence shape for meaning, not by applying a fixed punchy pattern. |

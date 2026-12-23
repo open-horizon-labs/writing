@@ -31,7 +31,7 @@ Load this when recurring writing rules matter across skills.
 - Replace defensive hedges with the claim, or preserve real uncertainty with a boundary.
 - Replace formulaic contrast with the direct claim unless the contrast corrects a live misconception.
 - Test what can have intent—both as subject and as recipient. People assume, decide, ask, tell, trust, and respond to rewards; systems, code, sketches, metrics, and bugs do not. Replace quiet artifact speech/cognition (`the first version assumed`, `the sketch tells me`, `the adapter asks`) and misdirected intent (`reward the bugs`) with the human actor or concrete mechanism (`I assumed`, `the sketch records`, `the adapter polls`, `copy over the bugs`; metrics reward *people* for behaviors, not bugs).
-- Replace vague intensifiers with evidence, scale, or deletion.
+- Cut empty intensifiers and redundant qualifiers: `actually` (unless contrasting a live misconception), `full` (`the full essay` -> `the essay`), `really`, `truly`, `literally`; replace vague scale with evidence or delete it.
 - Replace abstract shorthand with the action, object, behavior, or proof it hides.
 - Preserve roughness when it carries recognizable voice or necessary stance.
 

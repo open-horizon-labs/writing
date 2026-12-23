@@ -174,7 +174,7 @@ When cutting abstraction, do not merely swap in simpler words. Name what continu
 
 Concept agency rule:
 
-- Test what can actually have intent—both as **subject** and as **recipient (object)**—unless metaphor is intentional.
+- Test what can have intent—both as **subject** and as **recipient (object)**—unless metaphor is intentional.
 - **Subject side:** concepts, code, and documents do not want, believe, assume, ask, tell, say, know, decide, warn, confess, or care. Catch both theatrical verbs (`wants`, `admits`) and quiet everyday verbs (`assumed`, `said`, `tells me`, `asks`, `spoke to`).
 - **Object side:** do not aim intent-bearing verbs (`reward`, `punish`, `blame`, `persuade`, `teach`, `incentivize`) at inanimate artifacts, code, or bugs. Incentives reward *people* for behaviors; a metric cannot reward a bug.
 - Documents, dashboards, metrics, models, processes, and systems record, specify, display, poll, constrain, route, omit, or require.
@@ -217,7 +217,7 @@ General diction repair moves:
 - break formulaic `not this, but that` contrast into the direct claim unless the contrast corrects a real misconception;
 - replace concept agency with the actor or mechanism: concepts do not want, believe, ask, know, prove, or decide;
 - replace corporate verbs with observable actions;
-- cut clichés, vague intensifiers, and prestige filler;
+- cut clichés, empty intensifiers/redundant qualifiers (`actually` outside a direct contrast, `the full essay` -> `the essay`, `really`, `truly`), and prestige filler;
 - keep technical terms when they are the exact terms;
 - define terms only when the reader lacks the context;
 - preserve proper nouns when they carry evidence.
